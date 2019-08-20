@@ -87,6 +87,11 @@ All the commits can be found in the pull request. Here is the list of commits wh
 9. [Fixes offset issues leading to segmentation faults](https://github.com/OpenPrinting/cups-filters/commit/a082eebdf388e75fb3bb4f56384080f50d7db776)
 10. [Fixes crashing of imagetopdf when ppd is not provided](https://github.com/OpenPrinting/cups-filters/commit/04bf36d1296a0fecac592a36acb0cfb1da6dce50)
 
+## Additional Tasks
+With great support from my mentors, I was able to finish my official project before the timeline and therefore was assigned additional tasks.
+1. Bug fixes in imagetopdf
+2. GTK3+ Adaptor Backend: This project is a continuation from last year GSoC [work](https://github.com/ayush268/cpdb-gtk3-adaptor-backend). I am currently working on this and will able to finish this soon.
+
 # Footnotes
 
 ## cups-filters
