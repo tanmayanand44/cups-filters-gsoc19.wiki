@@ -79,9 +79,13 @@ All the commits can be found in the pull request. Here is the list of commits wh
 1. [Integration of Stable api's of poppler](https://github.com/OpenPrinting/cups-filters/commit/93e5f7be7d8a6d47b3d1a516b4ea765bbee77b3d)
 2. [Added output message prefixes](https://github.com/OpenPrinting/cups-filters/commit/d11397ceb8e0640e55857402a8929e33f564125a)
 3. [Minor poppler page enum fix](https://github.com/OpenPrinting/cups-filters/commit/e4cb2ccb76ad0209d7c55a1f8da9c1c516e10f25)
-3. [Minor poppler page enum fix](https://github.com/OpenPrinting/cups-filters/commit/e4cb2ccb76ad0209d7c55a1f8da9c1c516e10f25)
-3. [Minor poppler page enum fix](https://github.com/OpenPrinting/cups-filters/commit/e4cb2ccb76ad0209d7c55a1f8da9c1c516e10f25)
-3. [Minor poppler page enum fix](https://github.com/OpenPrinting/cups-filters/commit/e4cb2ccb76ad0209d7c55a1f8da9c1c516e10f25)
+4. [Fixed compile warnings](https://github.com/OpenPrinting/cups-filters/commit/e83a3d7ca6fdddf40f03ebcd060769bbd97b0808)
+5. [Added support for cmy and rgbw pdftoraster conversions](https://github.com/OpenPrinting/cups-filters/commit/c78c320a4a5373fc70e35b85bd03517e903e7077)
+6. [COPYING: Updated copyright information](https://github.com/OpenPrinting/cups-filters/commit/05c74aef140360f08e904ebf6feddfd1543e3c37)
+7. [Added handling of zero page input and minor code quality improvement](https://github.com/OpenPrinting/cups-filters/commit/656d5141a17237bac0882ed847225558c3d75de4)
+8. [Added antialiasing for better raster images](https://github.com/OpenPrinting/cups-filters/commit/fa5507e3ae6a505c2020a777febf9785615cb813)
+9. [Fixes offset issues leading to segmentation faults](https://github.com/OpenPrinting/cups-filters/commit/a082eebdf388e75fb3bb4f56384080f50d7db776)
+10. [Fixes crashing of imagetopdf when ppd is not provided](https://github.com/OpenPrinting/cups-filters/commit/04bf36d1296a0fecac592a36acb0cfb1da6dce50)
 
 # Footnotes
 
