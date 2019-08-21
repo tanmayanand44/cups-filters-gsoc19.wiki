@@ -62,7 +62,7 @@ With all these, we are able to correctly replicate all the required functionalit
 
 1. [pdftoraster uses non-public/internal APIs of Poppler #9](https://github.com/OpenPrinting/cups-filters/issues/9)
 2. [pdftoraster: New version segfaults on imagetopdf output #131](https://github.com/OpenPrinting/cups-filters/issues/131)
-3. [Graceful/Consistent handling of zero-page jobs](https://github.com/OpenPrinting/cups-filters/issues/117)
+3. [Graceful/Consistent handling of zero-page jobs #117](https://github.com/OpenPrinting/cups-filters/issues/117)
 
 ## Pull requests created:
 
