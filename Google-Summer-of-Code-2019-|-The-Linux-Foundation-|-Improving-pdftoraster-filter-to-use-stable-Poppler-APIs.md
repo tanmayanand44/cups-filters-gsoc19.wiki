@@ -29,7 +29,7 @@ I would like to express my sincere vote of thanks to my mentors, Sahil and Till,
 
 # About CUPS and CUPS-FILTERS
 
-[CUPS](https://www.cups.org/) is the standards-based, open source printing system developed by Apple Inc. for macOS® and other UNIX®-like operating systems. CUPS uses the Internet Printing Protocol (IPP) to support printing to local and network printers. CUPS is the primary printing software. CUPS-FILTERS is a software which is shipped with CUPS and is mainly responsible for, as the name suggests, filtering the data that goes to the printer, for example converting the print file to a format supported by the printer, getting [IPP](https://en.wikipedia.org/wiki/Internet_Printing_Protocol) attributes from the printer, etc.
+[CUPS](https://www.cups.org/) is the standards-based, open source printing system developed by Apple Inc. for macOS® and other UNIX®-like operating systems. CUPS uses the Internet Printing Protocol (IPP) to support printing to local and network printers. CUPS is the primary printing software. CUPS-FILTERS is a software which is shipped with CUPS ON non-MAC-OS operating systems and is mainly responsible for, as the name suggests, filtering the data that goes to the printer, for example converting the print file to a format supported by the printer, getting [IPP](https://en.wikipedia.org/wiki/Internet_Printing_Protocol) attributes from the printer, etc.
 
 # About the project
 
@@ -54,7 +54,7 @@ Firstly, it took me a lot of time to understand the huge codebase. Then when I w
 
 # Achievements
 
-With all these, we are able to correctly replicate all the required functionalities of `pdftoraster`, at the same time eliminating unstable Poppler APIs from its source. The code has been merged in the [master branch of `cups-filters`](https://github.com/OpenPrinting/cups-filters) and will be released first as a long standing improvement fix in **Ubuntu 19.10 Eoan Ermine**.
+With all these, we are able to correctly replicate all the required functionalities of `pdftoraster`, at the same time eliminating unstable Poppler APIs from its source. The code has been merged in the [master branch of `cups-filters`](https://github.com/OpenPrinting/cups-filters) and will be released first as a long-standing improvement fix in **Ubuntu 19.10 Eoan Ermine**.
 
 # Code Links
 
@@ -62,7 +62,7 @@ With all these, we are able to correctly replicate all the required functionalit
 
 1. [pdftoraster uses non-public/internal APIs of Poppler #9](https://github.com/OpenPrinting/cups-filters/issues/9)
 2. [pdftoraster: New version segfaults on imagetopdf output #131](https://github.com/OpenPrinting/cups-filters/issues/131)
-3. [https://github.com/OpenPrinting/cups-filters/issues/117 #117](https://github.com/OpenPrinting/cups-filters/issues/117)
+3. [Graceful/Consistent handling of zero-page jobs](https://github.com/OpenPrinting/cups-filters/issues/117)
 
 ## Pull requests created:
 
